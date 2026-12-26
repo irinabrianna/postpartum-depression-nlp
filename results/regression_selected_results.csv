@@ -1,0 +1,5 @@
+model,term,odds_ratio,ci_lower,ci_upper,n
+Crying + log postpartum weeks,CRYING,1.640512,1.421679,1.89303,3840
+Crying + log postpartum weeks,log_weeks,0.688216,0.64264,0.737025,3840
+All 13 symptoms + log postpartum weeks,CRYING,1.6821,1.4508,1.9502,3840
+All 13 symptoms + log postpartum weeks,log_weeks,0.6672,0.6213,0.7164,3840

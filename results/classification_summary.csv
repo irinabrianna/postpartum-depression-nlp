@@ -1,0 +1,4 @@
+experiment,posts,accuracy
+Baseline masked,48,0.5833333333333334
+Focused masked,26,0.7307692307692307
+Focused unmasked,26,0.8846153846153846

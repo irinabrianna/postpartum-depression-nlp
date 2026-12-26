@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+scipy
+statsmodels
+ipywidgets
+ipython
+jupyterlab
+zstandard
+google-genai

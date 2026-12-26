@@ -1,0 +1,8 @@
+private_data/
+data/
+*.zst
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+.venv/

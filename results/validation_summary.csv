@@ -1,0 +1,4 @@
+experiment,sample_size,agreement,cohen_kappa
+Gemini pilot,100,0.82,0.7604790419161677
+Haiku stratified validation,40,0.95,0.9333333333333333
+Keyword-filter validation,50,1.0,
